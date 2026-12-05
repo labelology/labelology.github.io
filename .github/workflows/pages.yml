@@ -22,7 +22,7 @@ jobs:
           cache: npm
       # The locked React plugin declares peer support through Vite 7.
       - run: npm ci --legacy-peer-deps
-      - run: npm run build -- --base=/labelology/
+      - run: npm run build
       - uses: actions/upload-pages-artifact@v3
         with:
           path: dist
